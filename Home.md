@@ -1,5 +1,9 @@
 "Combat" is poetry. Gain inspiration from Sources. Minigame to go "off the dome" or "create" things not based in inspiration. Maybe the Sources are defined by the words in the environment around them. Every character gets their own set of "off the dome" words. They also get utility words.
 
+# Important Questions
+
+- How to address the MMO duplicate story problem where everyone hears the same story from the same old man? Address it at all?
+
 # Proof of Concept Features
 
 - Mobile swiping controls for poem construction navigation
