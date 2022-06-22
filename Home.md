@@ -49,7 +49,18 @@
 - spirits affiliations (positive/negative)
 - lore affiliations (positive/negative)
 
+## Source properties
+
+- text
+- author
+- date composed
+- spirit affiliations
+- lore affiliations
+- geographic affiliations
+
 # Core Features within 3 Patches
+
+- Sources can be characters, ideas, locations, anything
 
 - An event/Source that is only available at a certain time of day
 
