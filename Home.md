@@ -2,7 +2,9 @@
 
 # Important Questions
 
-- How to address the MMO duplicate story problem where everyone hears the same story from the same old man? Address it at all?
+- How to address the MMO duplicate story problem where everyone hears the same story from the same old man? Address it at all? You can make the duplicate quests involve people who love to talk and/or entities that allow more repetition more like saying magic words at a location.
+
+- Should words/phrases be able to link to multiple sources? And then whenever you hit the target number of allusions for an entity they "get" it?
 
 # Proof of Concept Features
 
@@ -15,6 +17,8 @@
 - Navigation system (Twine)
 
 - Curiosity-based quests.
+
+- Sources actually give an array of words to use -- some people need more words from the source to "get" the allusion. You can keep going and write arbitrarily long poems, but some people don't like that.
 
 - Sufficient Source dependency inversion to create new ways of evaluating Sources later
 
@@ -37,6 +41,8 @@
 - You can recite poems anywhere to various effects.
 
 - The more poems you write & recite, the more you can remember.
+
+- Poems can get added to the canon for certain achievements and you can reference them as a Source.
 
 - Incorporate previously aesthetic-seeming details into gameplay/quests.
 
