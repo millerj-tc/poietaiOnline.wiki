@@ -29,7 +29,7 @@
 * * * You have to pull all sources on each evaluation because your poem could relate to any of them (does this mean you can make a poem that relates to a source that you don't know? That's kinda cool
 * * * That makes it easier to add player created poems as their own source.
 
-- Only pull sources once or twice a day. This is okay because it would take a while for player submitted poems to proliferate. 
+- Only pull sources once or twice a day into local storage. This is okay because it would take a while for player submitted poems to proliferate. 
 
 - Default response from speaking entities: "reminds me of..." and list sources (that they know?).
 
