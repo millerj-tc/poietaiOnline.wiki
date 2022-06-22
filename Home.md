@@ -18,6 +18,10 @@
 
 - Curiosity-based quests.
 
+- Words relate to sources. You can evaluate a poem by seeing if it hits a subjective target for # words to "conjure" source as well as evaluating "dominant" source(s).
+
+- Default response from speaking entities: "reminds me of..." and list sources (that they know?).
+
 - Sources actually give an array of words to use -- some people need more words from the source to "get" the allusion. You can keep going and write arbitrarily long poems, but some people don't like that.
 
 - Sufficient Source dependency inversion to create new ways of evaluating Sources later
