@@ -1,0 +1,59 @@
+"Combat" is poetry. Gain inspiration from Sources. Minigame to go "off the dome" or "create" things not based in inspiration. Maybe the Sources are defined by the words in the environment around them. Every character gets their own set of "off the dome" words. They also get utility words.
+
+# Proof of Concept Features
+
+- Mobile swiping controls for poem construction navigation
+
+- Firebase saving of user profiles: character name, "dome" words, stored poems
+
+# Core Features for First Launch
+
+- Navigation system (Twine)
+
+- Curiosity-based quests.
+
+- Sufficient Source dependency inversion to create new ways of evaluating Sources later
+
+- Source view menu
+
+- At a certain time each day, some slice (or all?) of the playerbase is pitted against the raid boss.
+
+## Source metrics 
+(how to code so that you can easily add more metrics later)
+
+ - "speed"
+ - warm/cool
+- spirits affiliations (positive/negative)
+- lore affiliations (positive/negative)
+
+# Core Features within 3 Patches
+
+- An event/Source that is only available at a certain time of day
+
+- You can recite poems anywhere to various effects.
+
+- The more poems you write & recite, the more you can remember.
+
+- Incorporate previously aesthetic-seeming details into gameplay/quests.
+
+- Different achievement levels for quests/raids/etc.
+
+- Sources that can only be claimed by the first X visitors (requires Firebase support to track)
+
+- Make it so that Mainline Story Quest and raid starts everyone from 0 but then they regain their powers to do the super raid.
+
+- Tasks that give (permanent?) bonuses.
+
+# Potential Features
+
+- "Consumable" Sources -- esp to help new players be relevant. Add to old areas.
+
+# Loose Notes
+
+Add new content to old sections as secrets.
+
+# Deprecated Notes
+
+At a certain point the encounter "locks" and whatever FX the boss was threatening take hold. Reactions can respond to a scale of "intensity" levels (aggression, attack) as well as subcategorizations such as "fire" or "physical". Combat is a decoupled system that puts objects on the stack for other folks to ingest with their functions. hat is the wordle element contrasted with progression element? Some kind of linguistic system where you can click any word to "adopt" it into your Gambit and there are a ton of base calculations it can do.
+
+Non-combat combat? "Narrative parsing" of prose to auto-generate Gambits?
