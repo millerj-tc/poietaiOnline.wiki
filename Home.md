@@ -24,6 +24,13 @@
 
 - Words relate to sources. You can evaluate a poem by seeing if it hits a subjective target for # words to "conjure" source as well as evaluating "dominant" source(s).
 
+* * You should have sources as base level entry in database because:
+
+* * * You have to pull all sources on each evaluation because your poem could relate to any of them (does this mean you can make a poem that relates to a source that you don't know? That's kinda cool
+* * * That makes it easier to add player created poems as their own source.
+
+- Only pull sources once or twice a day. This is okay because it would take a while for player submitted poems to proliferate. 
+
 - Default response from speaking entities: "reminds me of..." and list sources (that they know?).
 
 - Sources actually give an array of words to use -- some people need more words from the source to "get" the allusion. You can keep going and write arbitrarily long poems, but some people don't like that.
