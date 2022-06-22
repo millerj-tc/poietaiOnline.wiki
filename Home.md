@@ -10,6 +10,10 @@
 
 - Firebase saving of user profiles: character name, "dome" words, stored poems
 
+- "Seeing" other PCs at locations? Detecting their presence through smell or other "leftovers" (tracks)
+
+- NPCs referring to speaking to other PCs?
+
 # Core Features for First Launch
 
 - Navigation system (Twine)
