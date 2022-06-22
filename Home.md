@@ -10,7 +10,7 @@
 
 - Firebase saving of user profiles: character name, "dome" words, stored poems
 
-- "Seeing" other PCs at locations? Detecting their presence through smell or other "leftovers" (tracks)
+- "Seeing" other PCs at locations? Detecting their presence through smell or other "leftovers" (tracks). "While you were here," / "As you were here" X passed through and [did something] / [said something]
 
 - NPCs referring to speaking to other PCs?
 
