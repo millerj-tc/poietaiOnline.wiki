@@ -4,6 +4,8 @@
 
 - How to address the MMO duplicate story problem where everyone hears the same story from the same old man? Address it at all? You can make the duplicate quests involve people who love to talk and/or entities that allow more repetition more like saying magic words at a location.
 
+- Maybe at first just ship navigation, poetry mini-game, and the ability to save your favorite poems to your user profile.
+
 # Proof of Concept Features
 
 - Mobile swiping controls for poem construction navigation
