@@ -48,6 +48,8 @@
 
 - The more poems you write & recite, the more you can remember.
 
+- Sources that you can dive more deeply into -- find more ways of referencing them if you are very familiar, but not everyone gets it.
+
 - Poems can get added to the canon for certain achievements and you can reference them as a Source.
 
 - Incorporate previously aesthetic-seeming details into gameplay/quests.
