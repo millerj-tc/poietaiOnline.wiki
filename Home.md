@@ -74,6 +74,8 @@
 
 - Tasks that give (permanent?) bonuses. Use source words outside the source.
 
+- Slams with PC/NPC audiences and contestants.
+
 # Potential Features
 
 - extra source words or other bonus if you can guess real world location/person/etc the source is based on
