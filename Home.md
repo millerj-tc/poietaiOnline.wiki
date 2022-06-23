@@ -50,6 +50,8 @@
 
 # Core Features within 3 Patches
 
+- Some kind of animation or visual effect when composing poems
+
 - Different achievement levels for quests/raids/MSQs etc. 
 
 - NPCs referring to speaking to other PCs?
