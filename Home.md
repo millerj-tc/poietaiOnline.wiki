@@ -4,23 +4,19 @@
 
 # Design Principles
 
+- Sources can be characters, ideas, locations, anything
+
+- made up words/portmanteaus in sources to make some entries more unique
+
 - Make the duplicate quests involve people who love to talk and/or entities that allow more repetition more like saying magic words at a location.
 
+- Curiosity-based quests.
+
 # Proof of Concept Features
-
-- Mobile swiping controls for poem construction navigation
-
-- Firebase saving of user profiles: character name, "dome" words, stored poems
-
-- "Seeing" other PCs at locations? Detecting their presence through smell or other "leftovers" (tracks). "While you were here," / "As you were here" X passed through and [did something] / [said something]
-
-- NPCs referring to speaking to other PCs?
 
 # Core Features for First Launch
 
 - Navigation system (Twine)
-
-- Curiosity-based quests.
 
 - Words relate to sources. You can evaluate a poem by seeing if it hits a subjective target for # words to "conjure" source as well as evaluating "dominant" source(s).
 
@@ -29,17 +25,7 @@
 * * * You have to pull all sources on each evaluation because your poem could relate to any of them (does this mean you can make a poem that relates to a source that you don't know? That's kinda cool
 * * * That makes it easier to add player created poems as their own source.
 
-- Only pull sources once or twice a day into local storage. This is okay because it would take a while for player submitted poems to proliferate. 
-
-- Default response from speaking entities: "reminds me of..." and list sources (that they know?).
-
 - Sources actually give an array of words to use -- some people need more words from the source to "get" the allusion. You can keep going and write arbitrarily long poems, but some people don't like that.
-
-- allusion score increased if you use terms in close proximity?
-
-- made up words/portmanteaus
-
-- Sufficient Source dependency inversion to create new ways of evaluating Sources later
 
 - Source view menu
 
@@ -64,7 +50,9 @@
 
 # Core Features within 3 Patches
 
-- Sources can be characters, ideas, locations, anything
+- Different achievement levels for quests/raids/MSQs etc. 
+
+- NPCs referring to speaking to other PCs?
 
 - An event/Source that is only available at a certain time of day
 
@@ -77,8 +65,6 @@
 - Poems can get added to the canon for certain achievements and you can reference them as a Source.
 
 - Incorporate previously aesthetic-seeming details into gameplay/quests.
-
-- Different achievement levels for quests/raids/etc.
 
 - Sources that can only be claimed by the first X visitors (requires Firebase support to track)
 
