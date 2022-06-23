@@ -35,6 +35,10 @@
 
 - Sources actually give an array of words to use -- some people need more words from the source to "get" the allusion. You can keep going and write arbitrarily long poems, but some people don't like that.
 
+- allusion score increased if you use terms in close proximity?
+
+- made up words/portmanteaus
+
 - Sufficient Source dependency inversion to create new ways of evaluating Sources later
 
 - Source view menu
