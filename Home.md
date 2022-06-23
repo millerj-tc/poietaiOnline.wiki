@@ -84,9 +84,11 @@
 
 - Make it so that Mainline Story Quest and raid starts everyone from 0 but then they regain their powers to do the super raid.
 
-- Tasks that give (permanent?) bonuses.
+- Tasks that give (permanent?) bonuses. Use source words outside the source.
 
 # Potential Features
+
+- extra source words or other bonus if you can guess real world location/person/etc the source is based on
 
 - "Consumable" Sources -- esp to help new players be relevant. Add to old areas.
 
