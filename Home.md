@@ -72,7 +72,7 @@
 
 - Make it so that Mainline Story Quest and raid starts everyone from 0 but then they regain their powers to do the super raid.
 
-- Tasks that give (permanent?) bonuses. Use source words outside the source.
+- Tasks that give (permanent?) bonuses. Use source words outside the source. Manipulate creator grid to give more control. 
 
 - Slams with PC/NPC audiences and contestants.
 
