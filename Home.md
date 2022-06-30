@@ -96,6 +96,8 @@
 
 # Potential Features
 
+- source that pulls from IMDb movie summaries
+
 - extra source words or other bonus if you can guess real world location/person/etc the source is based on
 
 - "Consumable" Sources -- esp to help new players be relevant. Add to old areas.
