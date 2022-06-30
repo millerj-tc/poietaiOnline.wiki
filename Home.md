@@ -48,6 +48,10 @@
 - lore affiliations
 - geographic affiliations
 
+# Potential Future Bugs
+
+- what if number of memorizable poems changes during session? will you be able to retreieve more with firebase/GetUserPoems?
+
 # Core Features within 3 Patches
 
 - Poems that you hear other players recite since your last login are sources.
@@ -55,6 +59,14 @@
 - Poem titles
 
 - Some kind of animation or visual effect when composing poems
+
+- Waking up (logging in) is a special source
+
+- Every non-default word from memorized poems are added as words that can appear in poem grid (but not too high frequency so you don't feel like you're just recycling memorized phrases)
+
+- "MultiDiv" content (content that automatically adds other content to poem grid like "[" and "]") -- code for this already exists, just needs to be fixed.
+
+- Certain style of poem/source/words that are divinatory and give big tips for people who don't/can't figure things out 
 
 - Different achievement levels for quests/raids/MSQs etc. 
 
