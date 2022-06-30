@@ -50,6 +50,10 @@
 
 # Core Features within 3 Patches
 
+- Poems that you hear other players recite since your last login are sources.
+
+- Poem titles
+
 - Some kind of animation or visual effect when composing poems
 
 - Different achievement levels for quests/raids/MSQs etc. 
