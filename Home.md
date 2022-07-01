@@ -52,6 +52,8 @@
 
 - what if number of memorizable poems changes during session? will you be able to retreieve more with firebase/GetUserPoems?
 
+- what about private sources or making sure that you only iterate over "available" sources?
+
 # Core Features within 3 Patches
 
 - Scroll bar for minimized poem output tray -- will need to dynamically adjust height. If you add a scroll bar now it won't register that it needs to scroll because there is "plenty of room" off screen
