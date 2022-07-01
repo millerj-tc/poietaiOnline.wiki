@@ -64,6 +64,8 @@
 
 - Waking up (logging in) is a special source
 
+- You can have a special pet that is just yours that you can recite poems to. It develops a preference over time for familiar words.
+
 - Every non-default word from memorized poems are added as words that can appear in poem grid (but not too high frequency so you don't feel like you're just recycling memorized phrases)
 
 - "MultiDiv" content (content that automatically adds other content to poem grid like "[" and "]") -- code for this already exists, just needs to be fixed.
