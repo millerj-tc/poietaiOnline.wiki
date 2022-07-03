@@ -58,13 +58,15 @@
 
 # Core Features within 3 Patches
 
+- 
+
 - Scroll bar for minimized poem output tray -- will need to dynamically adjust height. If you add a scroll bar now it won't register that it needs to scroll because there is "plenty of room" off screen
 
 - Poems that you hear other players recite since your last login are sources.
 
 - Poem titles
 
-- Some kind of animation or visual effect when composing poems
+- Some kind of animation or visual effect when composing poems. Fontsize transition animation
 
 - Waking up (logging in) is a special source
 
