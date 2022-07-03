@@ -58,7 +58,7 @@
 
 # Core Features within 3 Patches
 
-- 
+- Character portraits for dialogue?
 
 - Scroll bar for minimized poem output tray -- will need to dynamically adjust height. If you add a scroll bar now it won't register that it needs to scroll because there is "plenty of room" off screen
 
