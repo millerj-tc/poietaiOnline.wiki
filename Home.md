@@ -58,6 +58,8 @@
 
 # Core Features within 3 Patches
 
+- regEx replace for first/middle/last in AppendCharacterReponse flow is broken by non-word characters in inserted strings like quotes, etc.
+
 - Create a character to indicate reserved replacement patterns like {{$keywords}}
 
 - Character portraits for dialogue?
