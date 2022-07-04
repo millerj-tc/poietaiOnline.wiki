@@ -52,6 +52,8 @@
 
 # Potential Future Bugs
 
+- a poem grid effect that adds more words to the empty grid spaces for the possibility of longer poems.
+
 - what if number of memorizable poems changes during session? will you be able to retreieve more with firebase/GetUserPoems?
 
 - what about private sources or making sure that you only iterate over "available" sources?
