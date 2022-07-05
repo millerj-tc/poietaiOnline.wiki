@@ -4,7 +4,7 @@
 
 # Design Principles
 
-- The "daily puzzle" is always in the courtyard. The courtyard sources change each patch based on season, characters, events, etc. There is someone there that you can impress. The courtyard is also the raidboss location?
+- The "daily puzzle" is always in the courtyard. The courtyard sources change each patch based on season, characters, events, etc. There is someone there that you can impress. The courtyard is also the raidboss location? There could be a person in the courtyard who is more of a traditional puzzle (looking for quantifiable things, gives you feedback like "that was your best try yet" or "that was better than the last one") and one who is more of a lore/word expansion puzzle. The trad puzzle could even ask you to imitate the style of other players for hard days.
 
 - Sources can be characters, ideas, locations, anything
 
