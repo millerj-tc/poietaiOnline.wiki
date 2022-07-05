@@ -60,6 +60,8 @@
 
 # Core Features within 3 Patches
 
+- Yselda has a memory of poems and will find one that matches the most words that you used and quote it back to you so it feels like you are riffing off of each other.
+
 - Create a character to indicate reserved replacement patterns like {{$keywords}}
 
 - Character portraits for dialogue?
