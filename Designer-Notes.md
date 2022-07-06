@@ -1,0 +1,63 @@
+# Design Principles
+
+- The "daily puzzle" is always in the courtyard. The courtyard sources change each patch based on season, characters, events, etc. There is someone there that you can impress. The courtyard is also the raidboss location? There could be a person in the courtyard who is more of a traditional puzzle (looking for quantifiable things, gives you feedback like "that was your best try yet" or "that was better than the last one") and one who is more of a lore/word expansion puzzle. The trad puzzle could even ask you to imitate the style of other players for hard days.
+
+- Sources can be characters, ideas, locations, anything
+
+- made up words/portmanteaus in sources to make some entries more unique
+
+- Make the duplicate quests involve people who love to talk and/or entities that allow more repetition more like saying magic words at a location.
+
+- Curiosity-based quests.
+
+# Potential Future Bugs
+
+- a poem grid effect that adds more words to the empty grid spaces for the possibility of longer poems.
+
+- what if number of memorizable poems changes during session? will you be able to retreieve more with firebase/GetUserPoems?
+
+- what about private sources or making sure that you only iterate over "available" sources?
+
+# Backend Features
+
+- Create a character to indicate reserved replacement patterns like {{$keywords}}
+
+- custom _TextIncludeSectionsLabeled in AppendCharacterResponsesFlow/ParseNavigation, etc.
+
+- Character portraits for dialogue?
+
+- Every non-default word from memorized poems are added as words that can appear in poem grid (but not too high frequency so you don't feel like you're just recycling memorized phrases)
+
+- "MultiDiv" content (content that automatically adds other content to poem grid like "[" and "]") -- code for this already exists, just needs to be fixed.
+
+- Certain style of poem/source/words that are divinatory and give big tips for people who don't/can't figure things out 
+
+- Scroll bar for minimized poem output tray -- will need to dynamically adjust height. If you add a scroll bar now it won't register that it needs to scroll because there is "plenty of room" off screen
+
+- An event/Source that is only available at a certain time of day
+
+- You can recite poems anywhere to various effects.
+
+- The more poems you write & recite, the more you can remember.
+
+- Sources that you can dive more deeply into -- find more ways of referencing them if you are very familiar, but not everyone gets it.
+
+- Incorporate previously aesthetic-seeming details into gameplay/quests.
+
+- Sources that can only be claimed by the first X visitors (requires Firebase support to track)
+
+- Tasks that give (permanent?) bonuses. Use source words outside the source. Manipulate creator grid to give more control. 
+
+- Slams with PC/NPC audiences and contestants.
+
+- source that pulls from IMDb movie summaries
+
+# Loose Notes
+
+Add new content to old sections as secrets.
+
+# Deprecated Notes
+
+At a certain point the encounter "locks" and whatever FX the boss was threatening take hold. Reactions can respond to a scale of "intensity" levels (aggression, attack) as well as subcategorizations such as "fire" or "physical". Combat is a decoupled system that puts objects on the stack for other folks to ingest with their functions. hat is the wordle element contrasted with progression element? Some kind of linguistic system where you can click any word to "adopt" it into your Gambit and there are a ton of base calculations it can do.
+
+Non-combat combat? "Narrative parsing" of prose to auto-generate Gambits?
