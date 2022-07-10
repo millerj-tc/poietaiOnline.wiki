@@ -20,6 +20,14 @@
 
 # Backend Features
 
+- echo cliffs: hear echoes of.poems recited there
+
+- can you make it so certain hyperlinks drop you different places in the world?
+
+- you try to yell into the void and match the composition of words in the collection of poems there while also altering it.
+
+- Match or complement a certain players poem.
+
 - Create a character to indicate reserved replacement patterns like {{$keywords}}
 
 - custom _TextIncludeSectionsLabeled in AppendCharacterResponsesFlow/ParseNavigation, etc.
