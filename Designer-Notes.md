@@ -20,6 +20,8 @@
 
 # Backend Features
 
+- highlight divs as they are appended
+
 - add word groups arrays so that you could evaluate if a word is "earthy" or "warm", etc.
 
 - echo cliffs: hear echoes of.poems recited there
