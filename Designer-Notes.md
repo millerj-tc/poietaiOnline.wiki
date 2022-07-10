@@ -20,6 +20,8 @@
 
 # Backend Features
 
+- add word groups arrays so that you could evaluate if a word is "earthy" or "warm", etc.
+
 - echo cliffs: hear echoes of.poems recited there
 
 - can you make it so certain hyperlinks drop you different places in the world?
