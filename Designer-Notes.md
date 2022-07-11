@@ -20,6 +20,12 @@
 
 # Backend Features
 
+- These two things should just be handled by html spans, etc. way easier than using REGEX
+
+-- Create a character to indicate reserved replacement patterns like {{$keywords}}
+
+-- custom _TextIncludeSectionsLabeled in AppendCharacterResponsesFlow/ParseNavigation, etc.
+
 - highlight divs as they are appended
 
 - add word groups arrays so that you could evaluate if a word is "earthy" or "warm", etc.
@@ -31,10 +37,6 @@
 - you try to yell into the void and match the composition of words in the collection of poems there while also altering it.
 
 - Match or complement a certain players poem.
-
-- Create a character to indicate reserved replacement patterns like {{$keywords}}
-
-- custom _TextIncludeSectionsLabeled in AppendCharacterResponsesFlow/ParseNavigation, etc.
 
 - Character portraits for dialogue?
 
