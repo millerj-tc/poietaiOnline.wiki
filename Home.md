@@ -2,8 +2,6 @@ Welcome to the Poietai Online Wiki! Following is a loose list of features that I
 
 - Poem titles
 
-- Computer characters reference conversations they've had with other human players
-
 - "Cosmetic" collectibles (changes to your character such as clothes, equipment, accessories that will be displayed when another player examines you)
 
 - Some kind of animation or visual effect when composing poems. Fontsize transition animation
