@@ -32,7 +32,7 @@
 
 - echo cliffs: hear echoes of.poems recited there
 
-- can you make it so certain hyperlinks drop you different places in the world?
+- can you make it so certain external hyperlinks drop you different places in the world? (like sharing a special hyperlink with friends that take them to a passage that can't be accessed from outside that external hyperlink?)
 
 - you try to yell into the void and match the composition of words in the collection of poems there while also altering it.
 
