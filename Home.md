@@ -8,6 +8,6 @@ Welcome to the Poietai Online Wiki! Following is a loose list of features that I
 
 - You can have a special pet that is just yours that you can recite poems to. It develops a preference over time for familiar words.
 
-- Yselda has a memory of poems and will find one that matches the most words that you used and quote it back to you so it feels like you are riffing off of each other
+- A character that will find a poem in their memory that matches the most words that you used and quote it back to you so it feels like you are riffing off of each other
 
 - Poems that you hear other players recite since your last login are sources.
