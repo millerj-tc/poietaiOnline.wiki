@@ -20,7 +20,7 @@
 
 # Backend Features
 
-- Ability: summon a specific word
+- Ability: summon a specific word or a random word from a specific source
 
 - These two things should just be handled by html spans, etc. way easier than using REGEX
 
