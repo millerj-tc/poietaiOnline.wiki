@@ -4,7 +4,7 @@ Welcome to the Poietai Online Wiki! Following is a loose list of features that I
 
 - Poem titles
 
-- "Cosmetic" collectibles (changes to your character such as clothes, equipment, accessories that will be displayed when another player examines you)
+- "Cosmetic" collectibles (changes to your character such as clothes, equipment, accessories that will be displayed when another player examines you -- and the ability to examine other players who are present at the same location)
 
 - Some kind of animation or visual effect when composing poems. Fontsize transition animation
 
