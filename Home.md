@@ -1,5 +1,7 @@
 Welcome to the Poietai Online Wiki! Following is a loose list of features that I plan on adding if there is sufficient interest/engagement.
 
+- Being able to unlock the ability to make longer poems by refilling the poem creator grid
+
 - Poem titles
 
 - "Cosmetic" collectibles (changes to your character such as clothes, equipment, accessories that will be displayed when another player examines you)
