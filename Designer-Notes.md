@@ -20,6 +20,8 @@
 
 # Backend Features
 
+- Ability: summon a specific word
+
 - These two things should just be handled by html spans, etc. way easier than using REGEX
 
 -- Create a character to indicate reserved replacement patterns like {{$keywords}}
