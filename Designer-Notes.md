@@ -12,9 +12,7 @@
 
 # Potential Future Bugs
 
-- a poem grid effect that adds more words to the empty grid spaces for the possibility of longer poems.
-
-- what if number of memorizable poems changes during session? will you be able to retreieve more with firebase/GetUserPoems?
+- exception list for poemFXConditions/PoemLength must be manually updated
 
 - what about private sources or making sure that you only iterate over "available" sources?
 
@@ -83,3 +81,5 @@ Add new content to old sections as secrets.
 At a certain point the encounter "locks" and whatever FX the boss was threatening take hold. Reactions can respond to a scale of "intensity" levels (aggression, attack) as well as subcategorizations such as "fire" or "physical". Combat is a decoupled system that puts objects on the stack for other folks to ingest with their functions. hat is the wordle element contrasted with progression element? Some kind of linguistic system where you can click any word to "adopt" it into your Gambit and there are a ton of base calculations it can do.
 
 Non-combat combat? "Narrative parsing" of prose to auto-generate Gambits?
+
+- what if number of memorizable poems changes during session? will you be able to retreieve more with firebase/GetUserPoems?
