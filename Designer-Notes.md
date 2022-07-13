@@ -24,6 +24,8 @@
 
 - Put all character preferences in a doc with a big comment at the top so that you remember to add a patch note if a character's preference schema changes.
 
+- Some kind of very basic "machine learning" for poem preferences. Maybe even just that characters prefer words that uniquely get used with them vs more general words that get used with everyone (crowdsource their preference - whatever the players project onto them).
+
 - These two things should just be handled by html spans, etc. way easier than using REGEX
 
 -- Create a character to indicate reserved replacement patterns like {{$keywords}}
