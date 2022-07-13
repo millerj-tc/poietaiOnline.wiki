@@ -20,7 +20,7 @@
 
 # Backend Features
 
-- Ability: summon a specific word or a random word from a specific source
+- Ability: summon a specific word or a random word from a specific source. Or refill up to X squares with random words from chosen source.
 
 - Put all character preferences in a doc with a big comment at the top so that you remember to add a patch note if a character's preference schema changes.
 
