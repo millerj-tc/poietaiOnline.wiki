@@ -10,7 +10,9 @@ Welcome to the Poietai Online Wiki! Following is a loose list of features that I
 
 - Some kind of animation or visual effect when composing poems. Fontsize transition animation
 
-- You can have a special pet that is just yours that you can recite poems to. It develops a preference over time for familiar words.
+- AI characters poem preferences can change slowly over time.
+
+- You can find a pet to accompany you.
 
 - A character that will find a poem in their memory that matches the most words that you used and quote it back to you so it feels like you are riffing off of each other
 
