@@ -22,6 +22,8 @@
 
 - Ability: summon a specific word or a random word from a specific source
 
+- Put all character preferences in a doc with a big comment at the top so that you remember to add a patch note if a character's preference schema changes.
+
 - These two things should just be handled by html spans, etc. way easier than using REGEX
 
 -- Create a character to indicate reserved replacement patterns like {{$keywords}}
