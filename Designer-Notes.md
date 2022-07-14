@@ -20,6 +20,8 @@
 
 - create "test" sections for each part of database and write function to copy stuff from test to main and vice versa.
 
+- what if memorized poems could gain their own properties the more you recite them and as they spread and gain some kind of effect (either in general or within slams etc)
+
 - Ability: summon a specific word or a random word from a specific source. Or refill up to X squares with random words from chosen source.
 
 - Put all character preferences in a doc with a big comment at the top so that you remember to add a patch note if a character's preference schema changes.
