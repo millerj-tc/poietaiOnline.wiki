@@ -20,7 +20,7 @@
 
 - create "test" sections for each part of database and write function to copy stuff from test to main and vice versa.
 
-- what if memorized poems could gain their own properties the more you recite them and as they spread and gain some kind of effect (either in general or within slams etc). Like maybe there is a pattern to what kinds of poems cast the spell "unlock doors" so everyone can have an "unlock doors" spell that is different than everyone else's.
+- what if memorized poems could gain their own properties the more you recite them and as they spread and gain some kind of effect (either in general or within slams etc). Like maybe there is a pattern to what kinds of poems cast the spell "unlock doors" so everyone can have an "unlock doors" spell that is different than everyone else's. Poems could also gain XP for different attributes based on situations you use them in to give them more nuance. So maybe there is a basic requirement for a "fire" spell so that it makes some degree of sense, but then if you use it in situations where it gains "lightning" XP it can be a fire/lightning spell.
 
 - Ability: summon a specific word or a random word from a specific source. Or refill up to X squares with random words from chosen source.
 
