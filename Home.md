@@ -18,6 +18,10 @@ Right now, you can't. I wanted to launch the simplest possible version of this i
 
 Yep! Keep on reading for a list of things I would like to add, given enough time and engagement.
 
+* Can I look at the code?
+
+Everything other than the file called "worldPassages" which contains all of the actual game information and would ruin the fun of trying to figure things out.
+
 ## Planned Future Features
 
 - Being able to unlock the ability to make longer poems by refilling the poem creator grid
