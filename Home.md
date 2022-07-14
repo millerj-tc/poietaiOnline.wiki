@@ -15,5 +15,3 @@ Welcome to the Poietai Online Wiki! Following is a loose list of features that I
 - You can find a pet to accompany you.
 
 - A character that will find a poem in their memory that matches the most words that you used and quote it back to you so it feels like you are riffing off of each other
-
-- Poems that you hear other players recite since your last login are sources.
