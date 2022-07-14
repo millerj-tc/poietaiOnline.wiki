@@ -1,4 +1,24 @@
-Welcome to the Poietai Online Wiki! Following is a loose list of features that I plan on adding if there is sufficient interest/engagement.
+# Welcome to the Poietai Online Wiki! 
+
+## FAQ
+
+* I don't get it
+
+Poietai Online is a persistent online multiplayer game. Characters you interact with will remember things you've said and you can permanently unlock new things in the gameworld as you explore.
+
+* So how do I WIN?
+
+This isn't a game super about winning. You can try to get the computer characters to like your poems the most, if you want. There is a logic to what kinds of poems they like or don't like which you can try to figure out.
+
+* So how do I interact with the other human players?
+
+Right now, you can't. I wanted to launch the simplest possible version of this idea so right now you can just see what other players are doing by talking to the computer characters and seeing who else is making it into the favorite poems. I plan more interactive features in the future if there is sufficient engagement with this beta version.
+
+* Future features?
+
+Yep! Keep on reading for a list of things I would like to add, given enough time and engagement.
+
+## Planned Future Features
 
 - Being able to unlock the ability to make longer poems by refilling the poem creator grid
 
